@@ -1,0 +1,1 @@
+from .models import TitanExchangeBaseModel as base_project_model
